@@ -9,6 +9,10 @@ export class ArrayUtils {
     return acc + curr;
   }
 
+  multiply(acc: number, curr: number): number {
+    return acc * curr;
+  }
+
   getMapOfOccurrences<T>(batterie: T[]) {
     const map = new Map<T, number>();
     batterie.forEach((item) => {
