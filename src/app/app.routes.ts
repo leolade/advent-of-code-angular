@@ -30,6 +30,11 @@ import {day7Part12025Input} from "./2025/7/day7-part1-2025-input";
 import {Day7Part12025} from "./2025/7/day7-part1-2025";
 import {day7Part22025Input} from "./2025/7/day7-part2-2025-input";
 import {Day7Part22025} from "./2025/7/day7-part2-2025";
+import {day2Part12026Input} from "./2026/2/day2-part1-2026-input";
+import {Day2Part12026} from "./2026/2/day2-part1-2026";
+import {day2Part22026Input} from "./2026/2/day2-part2-2026-input";
+import {Day2Part22026} from "./2026/2/day2-part2-2026";
+
 
 
 
@@ -146,6 +151,22 @@ export const routes: Routes = [    {
         providers: [{provide: PUZZLE_INPUT, useValue: day7Part22025Input}, {
             provide: SOLUTION_SERVICE,
             useClass: Day7Part22025
+        }]
+    },
+    {
+        path: '2026/2/1',
+        component: PuzzlePart,
+        providers: [{provide: PUZZLE_INPUT, useValue: day2Part12026Input}, {
+            provide: SOLUTION_SERVICE,
+            useClass: Day2Part12026
+        }]
+    },
+    {
+        path: '2026/2/2',
+        component: PuzzlePart,
+        providers: [{provide: PUZZLE_INPUT, useValue: day2Part22026Input}, {
+            provide: SOLUTION_SERVICE,
+            useClass: Day2Part22026
         }]
     },
 ];
